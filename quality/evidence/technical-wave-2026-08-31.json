@@ -1,0 +1,28 @@
+{
+  "project": "gabriel-job-radar",
+  "timestamp": "2026-08-31T06:05:01.638Z",
+  "date": "2026-08-31",
+  "plan": [
+    {
+      "type": "test",
+      "command": "npm run test"
+    }
+  ],
+  "results": [
+    {
+      "type": "test",
+      "command": "npm run test",
+      "status": "PASS",
+      "exit_code": 0,
+      "duration_ms": 249,
+      "output": "> gabriel-job-radar@1.0.0 test\n> node --test tests/*.test.mjs\n\nTAP version 13\n# Subtest: Aníbal radar exposes the protected Career Agent controls\nok 1 - Aníbal radar exposes the protected Career Agent controls\n  ---\n  duration_ms: 0.850125\n  type: 'test'\n  ...\n# Subtest: fit and outcome calibration remain explicit and ordered\nok 2 - fit and outcome calibration remain explicit and ordered\n  ---\n  duration_ms: 0.293542\n  type: 'test'\n  ...\n# Subtest: only documented opportunities carry curated decision signals\nok 3 - only documented opportunities carry curated decision signals\n  ---\n  duration_ms: 0.240916\n  type: 'test'\n  ...\n# Subtest: dossier generation is explicit, authenticated and non-persistent\nok 4 - dossier generation is explicit, authenticated and non-persistent\n  ---\n  duration_ms: 0.185417\n  type: 'test'\n  ...\n# Subtest: analysis remains explicit and sends bearer auth plus requestId\nok 5 - analysis remains explicit and sends bearer auth plus requestId\n  ---\n  duration_ms: 0.165541\n  type: 'test'\n  ...\n# Subtest: member workspace is resolved before enabling career analysis\nok 6 - member workspace is resolved before enabling career analysis\n  ---\n  duration_ms: 0.130458\n  type: 'test'\n  ...\n# Subtest: frontend contains no Google AI API key\nok 7 - frontend contains no Google AI API key\n  ---\n  duration_ms: 0.205209\n  type: 'test'\n  ...\n# Subtest: family portal resolves the server-side member without a profile selector\nok 8 - family portal resolves the server-side member without a profile selector\n  ---\n  duration_ms: 0.622041\n  type: 'test'\n  ...\n# Subtest: family portal keeps credentials and career data out of browser storage\nok 9 - family portal keeps credentials and career data out of browser storage\n  ---\n  duration_ms: 0.146416\n  type: 'test'\n  ...\n1..9\n# tests 9\n# suites 0\n# pass 9\n# fail 0\n# cancelled 0\n# skipped 0\n# todo 0\n# duration_ms 63.756125"
+    }
+  ],
+  "summary": {
+    "pass": 1,
+    "fail": 0,
+    "skip": 0,
+    "timeout": 0
+  },
+  "overall": "PASS"
+}
