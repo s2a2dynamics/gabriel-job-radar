@@ -3,13 +3,31 @@ name: CI — gabriel-job-radar (SADF Quality Gate G4)
 on:
   pull_request:
     branches: [main]
+    paths-ignore:
+      - '**.md'
+      - 'docs/**'
+      - 'BITACORA*.md'
+      - 'IDEAS*.md'
+      - 'TIEMPO*.md'
   push:
     branches: [main]
+    paths-ignore:
+      - '**.md'
+      - 'docs/**'
+      - 'BITACORA*.md'
+      - 'IDEAS*.md'
+      - 'TIEMPO*.md'
+
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
 
 jobs:
   verify:
     name: Quality Gate
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
